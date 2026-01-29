@@ -77,7 +77,7 @@ function loadQuestion() {
     const container = document.getElementById('options-container');
     container.innerHTML = "";
     
-    const shuffledChoices = [...q.pilihan].sort(() => 0.5 - Math.random());
+    const shuffledChoices = [...q.pilihan].sort(() => 1.0 - Math.random());
     
     shuffledChoices.forEach((pil) => {
         const btn = document.createElement('button');
